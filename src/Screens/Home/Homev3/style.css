@@ -1,0 +1,124 @@
+/* HomeV3 Styles - AISAR Safety & Verification Platform */
+
+.homev3-root {
+  min-height: 100vh;
+  background-color: #07162e;
+  color: #f8f8f8;
+  overflow-x: hidden;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.homev3-nav {
+  background: rgba(7, 22, 46, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(104, 200, 240, 0.14);
+}
+
+/* White Hero Truck Banner Card */
+.homev3-hero-banner {
+  background-color: #f8fafc;
+  background-size: cover;
+  background-position: right center;
+  position: relative;
+  overflow: hidden;
+}
+
+.homev3-hero-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(248, 250, 252, 0.98) 0%, rgba(248, 250, 252, 0.92) 38%, rgba(248, 250, 252, 0.15) 75%, transparent 100%);
+  pointer-events: none;
+}
+
+/* Light Sections */
+.homev3-light-section {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.homev3-light-card {
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+}
+
+.homev3-dark-card {
+  background-color: #07162e;
+  color: #f8f8f8;
+  border: 1px solid rgba(104, 200, 240, 0.25);
+}
+
+/* Dark Sections */
+.homev3-dark-section {
+  background-color: #07162e;
+  color: #f8f8f8;
+}
+
+/* Phone Mockup */
+.homev3-phone {
+  background: #0f172a;
+  border: 3px solid rgba(148, 163, 184, 0.35);
+  border-radius: 26px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+}
+
+/* Route Map Card */
+.homev3-route-card {
+  background: radial-gradient(circle at 50% 45%, rgba(104, 200, 240, 0.16) 0%, rgba(11, 29, 57, 0.95) 75%);
+  border: 1px solid rgba(104, 200, 240, 0.28);
+}
+
+.homev3-map-grid {
+  background-image:
+    linear-gradient(rgba(104, 200, 240, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(104, 200, 240, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* FAQ Accordion */
+.homev3-faq-item {
+  background: rgba(16, 39, 71, 0.65);
+  border: 1px solid rgba(104, 200, 240, 0.18);
+  transition: border-color 0.2s ease;
+}
+
+.homev3-faq-item:hover {
+  border-color: rgba(104, 200, 240, 0.45);
+}
+
+/* Bottom CTA Banner */
+.homev3-cta-banner {
+  background-size: cover;
+  background-position: right center;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(104, 200, 240, 0.25);
+}
+
+.homev3-cta-overlay {
+  background: linear-gradient(90deg, rgba(7, 22, 46, 0.96) 0%, rgba(7, 22, 46, 0.85) 48%, rgba(7, 22, 46, 0.2) 100%);
+}
+
+@keyframes homev3-roadmap-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+.homev3-roadmap-active::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 9999px;
+  border: 2px solid #68C8F0;
+  animation: homev3-roadmap-pulse 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
